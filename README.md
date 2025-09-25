@@ -16,4 +16,6 @@ Should work to replicate the environment and results (as of 9/25/2025, the site 
 
 Long term will work on archiving this on something like CrimRXiv.
 
+For the csv files you could download, I just manually downloaded them and put them in the root of the project.
+
 Andrew Wheeler
